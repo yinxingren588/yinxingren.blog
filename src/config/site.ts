@@ -12,7 +12,7 @@ export const PRIMARY_KEYWORD = '隐形人官网';
 export const SECONDARY_KEYWORD = '隐形人机场';
 export const BRAND_KEYWORDS = ['隐形人', '隐形人官网', '隐形人机场', '隐形人官方网站', '隐形人专线', 'Invisible'] as const;
 
-export const TELEGRAM_CHANNEL_URL = 'https://t.me/+diFXhmhTx-E4Mjc1'; // 官方公告频道
+export const TELEGRAM_CHANNEL_URL = 'https://t.me/yinxingren888'; // 官方公告频道
 export const TELEGRAM_GROUP_URL = 'https://t.me/+YnHn1D4JK7c2Yjg1'; // 官方交流群
 
 /**
