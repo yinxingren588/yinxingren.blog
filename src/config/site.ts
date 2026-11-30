@@ -16,6 +16,23 @@ export const TELEGRAM_CHANNEL_URL = 'https://t.me/yinxingren888'; // 官方公�
 export const TELEGRAM_GROUP_URL = 'https://t.me/+YnHn1D4JK7c2Yjg1'; // 官方交流群
 
 /**
+ * 友情链接与合作伙伴配置
+ */
+export interface FriendLink {
+  name: string;
+  url: string;
+  title?: string;
+}
+
+export const FRIEND_LINKS: FriendLink[] = [
+  {
+    name: '机场推荐排行榜',
+    url: 'https://tutunetwork.blog/airports/',
+    title: '机场推荐排行榜（2026）：优质机场与线路对比',
+  },
+];
+
+/**
  * Crisp 在线客服系统配置
  * 可配置 Crisp Website ID (UUID 格式，例如 '12345678-1234-1234-1234-123456789abc')
  * 或配置 Crisp 专属在线聊天链接 CRISP_CHAT_URL
@@ -90,6 +107,7 @@ export const SITE_CONFIG = {
   telegramGroupUrl: TELEGRAM_GROUP_URL,
   identity: SITE_IDENTITY,
   guarantee: OFFICIAL_GUARANTEE_TEXT,
+  friendLinks: FRIEND_LINKS,
   sitemapUrl: `${SITE_URL}/sitemap.xml`,
   robotsUrl: `${SITE_URL}/robots.txt`,
 } as const;

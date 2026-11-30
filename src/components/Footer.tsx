@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import Logo from '@/components/Logo';
-import { BRAND_NAME, BRAND_NAME_EN, OFFICIAL_GUARANTEE_TEXT } from '@/config/site';
+import { BRAND_NAME, BRAND_NAME_EN, OFFICIAL_GUARANTEE_TEXT, FRIEND_LINKS } from '@/config/site';
 import { ShieldCheck, Lock, Activity } from 'lucide-react';
 
 /**
@@ -141,8 +141,29 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
+        {/* 友情链接 */}
+        {FRIEND_LINKS.length > 0 && (
+          <div className="mt-8 pt-6 border-t border-slate-200 text-xs">
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+              <span className="text-slate-400 font-mono text-[11px]">友情链接:</span>
+              {FRIEND_LINKS.map((link) => (
+                <a
+                  key={link.url}
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title={link.title || link.name}
+                  className="text-slate-600 hover:text-blue-600 transition-colors"
+                >
+                  {link.name}
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+
         {/* 底部官方版权与服务承诺 */}
-        <div className="mt-12 pt-8 border-t border-slate-200 text-xs text-slate-500 space-y-3">
+        <div className="mt-6 pt-6 border-t border-slate-200 text-xs text-slate-500 space-y-3">
           <p className="leading-relaxed text-[11px] text-slate-500">
             {OFFICIAL_GUARANTEE_TEXT}
           </p>
