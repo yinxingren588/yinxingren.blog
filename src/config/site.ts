@@ -26,9 +26,9 @@ export interface FriendLink {
 
 export const FRIEND_LINKS: FriendLink[] = [
   {
-    name: '机场推荐排行榜',
+    name: '菟菟博客',
     url: 'https://tutunetwork.blog/airports/',
-    title: '机场推荐排行榜（2026）：优质机场与线路对比',
+    title: '菟菟博客 · 机场推荐排行榜',
   },
 ];
 
